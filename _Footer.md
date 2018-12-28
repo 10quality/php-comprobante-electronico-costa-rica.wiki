@@ -1,0 +1,1 @@
+(c) 2018 - [10 Quality Studio](https://www.10quality.com/).
