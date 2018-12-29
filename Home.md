@@ -1,5 +1,7 @@
 Este paquete sirve para generar comprobantes electronicos y enviarlos a hacienda (Costa Rica).
 
+**NOTA:** La codificacion esta realizada en ingles para mantener un estandar global.
+
 ## Instalacion
 
 Este paquete de PHP fue diseñado para ser implementado como dependecia utilizando [composer](https://getcomposer.org/). Sin embargo es posible descargarlo y referenciarlo de manera manual.
@@ -17,3 +19,13 @@ Descargar la ultima version oficial, descomprimir el Zip y pagar el contenido de
 ```php
 require_once('[carpeta-proyecto]/php-comprobante-electronico-costa-rica/src/Api.php');
 ```
+
+## Utilizacion
+
+### Generar XML
+
+Antes de proceder con la generacion, es importante entender los componenetes y la informacion requerida para generar una factura electronica.
+
+* **Enumeradores**: Los enumeradores (`Enum`) son listados usados para definir tipos de informacion. (Ejemplo: tipo de pago, tipo de entidad, tipo de unidad de medida, entre otros).
+* **Entidades**: Una entidad (`Entity`) representa al receptor o al emisor de una factura. La entidad puede ser una persona individual, persona foranea o persona juridica (empresa).
+* **Items**: Un item (`Item`), o articulo de compra, representa una linea de detalle dentro de una factura electronica.
