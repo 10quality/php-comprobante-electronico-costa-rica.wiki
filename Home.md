@@ -29,4 +29,4 @@ Antes de proceder con la generacion, es importante entender los componenetes y l
 * [**Enumeradores**](https://github.com/10quality/php-comprobante-electronico-costa-rica/wiki/Codex:-Enumerador): Los enumeradores (`Enum`) son listados usados para definir tipos de informacion. (Ejemplo: tipo de pago, tipo de entidad, tipo de unidad de medida, entre otros).
 * [**Entidades**](https://github.com/10quality/php-comprobante-electronico-costa-rica/wiki/Codex:-Entidad): Una entidad (`Entity`) representa al receptor o al emisor de una factura. La entidad puede ser una persona individual, persona foranea o persona juridica (empresa).
 * [**Items**](https://github.com/10quality/php-comprobante-electronico-costa-rica/wiki/Codex:-Item): Un item (`Item`), o articulo de compra, representa una linea de detalle dentro de una factura electronica.
-* **Factura**: Una factura (`Invoice`) actua como recibo o factura de una orden de compra.
+* [**Factura**](https://github.com/10quality/php-comprobante-electronico-costa-rica/wiki/Codex:-Factura): Una factura (`Invoice`) actua como recibo o factura de una orden de compra.
