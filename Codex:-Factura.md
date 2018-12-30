@@ -49,6 +49,13 @@ $invoice = new Invoice(['currency' => 'USD', 'paymentType' => PaymentType::CASH]
 | **total** | `float` | Monto total. |
 | **items** | [`Collection`](https://github.com/10quality/wpmvc-mvc/blob/v2.0/src/Collection.php) | Coleccion de [items](https://github.com/10quality/php-comprobante-electronico-costa-rica/wiki/Codex:-Item) (o articulos). |
 
+### Metodos
+
+| Metodo | Parametros | Retorna | Descripcion |
+| ------ | ---------- | ------- | ----------- |
+| **add(Item $item)** | `$item`: Item a agregar. | `void` | Metodo utilizado para agregar items (articulos) a la factura. |
+| **toXml()** | | [`SimpleXMLElement`](http://php.net/manual/en/class.simplexmlelement.php) | Convierte la factura en el formato XML requerido por hacienda. |
+
 ### Conversiones
 
 #### Array
