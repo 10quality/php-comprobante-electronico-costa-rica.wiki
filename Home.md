@@ -26,7 +26,7 @@ require_once('[carpeta-proyecto]/php-comprobante-electronico-costa-rica/src/Api.
 
 Este paquete soporta español e inglés. Por defecto, todos los textos se encuentran en inglés para estandarizar los mismos con el lenguaje de programacion (PHP).
 
-Sin embargo es posible indicarle al paquete que se desea utilizar las traducciones al español, simplemente corre la siguiente linea despues de haberlo cargado en tiempo de ejecución.
+Sin embargo es posible indicarle al paquete que se desea utilizar las traducciones al español, simplemente corre la siguiente linea despues de haberlo cargado en tiempo de ejecución. Para mas informacion lee el siguiente [articulo](https://github.com/10quality/php-comprobante-electronico-costa-rica/wiki/Localizaci%C3%B3n).
 
 ```php
 __i18nInit('es', __DIR__.'/cache/');
