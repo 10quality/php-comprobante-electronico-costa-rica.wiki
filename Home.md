@@ -22,6 +22,16 @@ require_once('[carpeta-proyecto]/php-comprobante-electronico-costa-rica/src/Api.
 
 ## Utilizacion
 
+### Localización
+
+Este paquete soporta español e inglés. Por defecto, todos los textos se encuentran en inglés para estandarizar los mismos con el lenguaje de programacion (PHP).
+
+Sin embargo es posible indicarle al paquete que se desea utilizar las traducciones al español, simplemente corre la siguiente linea despues de haberlo cargado en tiempo de ejecución.
+
+```php
+__i18nInit('es', __DIR__.'/cache/');
+```
+
 ### Generar XML
 
 Antes de proceder con la generacion, es importante entender los componenetes y la informacion requerida para generar una factura electronica.
